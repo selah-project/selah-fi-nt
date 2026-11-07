@@ -1,0 +1,254 @@
+{:lang :fi,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "Uskottava"]
+   ["ὁ" "[art.]"]
+   ["λόγος·" "sana"]
+   ["εἴ" "jos"]
+   ["τις" "joku"]
+   ["ἐπισκοπῆς" "kaitsijanviran"]
+   ["ὀρέγεται," "havittelee"]
+   ["καλοῦ" "hyvän"]
+   ["ἔργου" "työn"]
+   ["ἐπιθυμεῖ." "halajaa"]],
+  2
+  [["δεῖ" "täytyy"]
+   ["οὖν" "siis"]
+   ["τὸν" "[art.]"]
+   ["ἐπίσκοπον" "kaitsijan"]
+   ["ἀνεπίλημπτον" "moitteettoman"]
+   ["εἶναι," "olla"]
+   ["μιᾶς" "yhden"]
+   ["γυναικὸς" "vaimon"]
+   ["ἄνδρα," "miehen"]
+   ["νηφάλιον," "raaittavan"]
+   ["σώφρονα," "määrätietoisen"]
+   ["κόσμιον," "säädyllisen"]
+   ["φιλόξενον," "vierastuntiisen"]
+   ["διδακτικόν," "opetuskykyisen"]],
+  3
+  [["μὴ" "ei"]
+   ["πάροινον," "viinille alttiin"]
+   ["μὴ" "ei"]
+   ["πλήκτην," "tappelija"]
+   ["ἀλλὰ" "vaan"]
+   ["ἐπιεικῆ," "lempeän"]
+   ["ἄμαχον," "riitattoman"]
+   ["ἀφιλάργυρον," "rahaa rakastamattoman"]],
+  4
+  [["τοῦ" "[art.]"]
+   ["ἰδίου" "oman"]
+   ["οἴκου" "kotinsa"]
+   ["καλῶς" "hyvin"]
+   ["προϊστάμενον," "johtavan"]
+   ["τέκνα" "lapsia"]
+   ["ἔχοντα" "pitävän"]
+   ["ἐν" "[prep.]"]
+   ["ὑποταγῇ" "kuuliaisuudessa"]
+   ["μετὰ" "[prep.]"]
+   ["πάσης" "kaiken"]
+   ["σεμνότητος·" "arvokkuuden"]],
+  5
+  [["εἰ" "jos"]
+   ["δέ" "mutta"]
+   ["τις" "joku"]
+   ["τοῦ" "[art.]"]
+   ["ἰδίου" "oman"]
+   ["οἴκου" "kotinsa"]
+   ["προστῆναι" "johtamaan"]
+   ["οὐκ" "ei"]
+   ["οἶδεν," "tiedä"]
+   ["πῶς" "miten"]
+   ["ἐκκλησίας" "seurakunnan"]
+   ["θεοῦ" "Jumalan"]
+   ["ἐπιμελήσεται;" "hän huolehtii"]],
+  6
+  [["μὴ" "ei"]
+   ["νεόφυτον," "uuskääntyneen"]
+   ["ἵνα" "jotta"]
+   ["μὴ" "ei"]
+   ["τυφωθεὶς" "pöyhistyen"]
+   ["εἰς" "[prep.]"]
+   ["κρίμα" "tuomioon"]
+   ["ἐμπέσῃ" "lankeaisi"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "Paholaisen"]],
+  7
+  [["δεῖ" "täytyy"]
+   ["δὲ" "myös"]
+   ["καὶ" "myös"]
+   ["μαρτυρίαν" "todistuksen"]
+   ["καλὴν" "hyvän"]
+   ["ἔχειν" "saada"]
+   ["ἀπὸ" "[prep.]"]
+   ["τῶν" "[art.]"]
+   ["ἔξωθεν," "ulkopuolelta"]
+   ["ἵνα" "jotta"]
+   ["μὴ" "ei"]
+   ["εἰς" "[prep.]"]
+   ["ὀνειδισμὸν" "herjaukseen"]
+   ["ἐμπέσῃ" "lankeaisi"]
+   ["καὶ" "ja"]
+   ["παγίδα" "ansaan"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "Paholaisen"]],
+  8
+  [["διακόνους" "Diakonit"]
+   ["ὡσαύτως" "samoin"]
+   ["σεμνούς," "arvokkaita"]
+   ["μὴ" "ei"]
+   ["διλόγους," "kaksikielisiä"]
+   ["μὴ" "ei"]
+   ["οἴνῳ" "viiniin"]
+   ["πολλῷ" "paljoon"]
+   ["προσέχοντας," "antautuvia"]
+   ["μὴ" "ei"]
+   ["αἰσχροκερδεῖς," "häpeällisen voitontavoittelun"]],
+  9
+  [["ἔχοντας" "pitäen"]
+   ["τὸ" "[art.]"]
+   ["μυστήριον" "salaisuuden"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "uskon"]
+   ["ἐν" "[prep.]"]
+   ["καθαρᾷ" "puhtaassa"]
+   ["συνειδήσει." "omassatunnossa"]],
+  10
+  [["καὶ" "ja"]
+   ["οὗτοι" "näiden"]
+   ["δὲ" "mutta"]
+   ["δοκιμαζέσθωσαν" "koeteltakoon"]
+   ["πρῶτον," "ensin"]
+   ["εἶτα" "sitten"]
+   ["διακονείτωσαν" "palvelkoot"]
+   ["ἀνέγκλητοι" "moitteettomina"]
+   ["ὄντες." "ollen"]],
+  11
+  [["γυναῖκας" "Vaimot"]
+   ["ὡσαύτως" "samoin"]
+   ["σεμνάς," "arvokkaita"]
+   ["μὴ" "ei"]
+   ["διαβόλους," "panettelijoita"]
+   ["νηφαλίους," "raaittavia"]
+   ["πιστὰς" "uskollisia"]
+   ["ἐν" "[prep.]"]
+   ["πᾶσιν." "kaikessa"]],
+  12
+  [["διάκονοι" "Diakonit"]
+   ["ἔστωσαν" "olkoot"]
+   ["μιᾶς" "yhden"]
+   ["γυναικὸς" "vaimon"]
+   ["ἄνδρες," "miehiä"]
+   ["τέκνων" "lastensa"]
+   ["καλῶς" "hyvin"]
+   ["προϊστάμενοι" "johtavia"]
+   ["καὶ" "ja"]
+   ["τῶν" "[art.]"]
+   ["ἰδίων" "omiensa"]
+   ["οἴκων·" "koteja"]],
+  13
+  [["οἱ" "[art.]"]
+   ["γὰρ" "sillä"]
+   ["καλῶς" "hyvin"]
+   ["διακονήσαντες" "palvelleet"]
+   ["βαθμὸν" "aseman"]
+   ["ἑαυτοῖς" "itselleen"]
+   ["καλὸν" "hyvän"]
+   ["περιποιοῦνται" "hankkivat"]
+   ["καὶ" "ja"]
+   ["πολλὴν" "suuren"]
+   ["παρρησίαν" "rohkeuden"]
+   ["ἐν" "ssa"]
+   ["πίστει" "uskossa"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "ssa"]
+   ["Χριστῷ" "Kristuksessa"]
+   ["Ἰησοῦ." "Jeesuksessa"]],
+  14
+  [["Ταῦτά" "Nämä"]
+   ["σοι" "sinulle"]
+   ["γράφω," "kirjoitan"]
+   ["ἐλπίζων" "toivoen"]
+   ["ἐλθεῖν" "saapua"]
+   ["πρὸς" "luo"]
+   ["σὲ" "sinut"]
+   ["τάχιον·" "pikemmin"]],
+  15
+  [["ἐὰν" "jos"]
+   ["δὲ" "mutta"]
+   ["βραδύνω," "viivyn"]
+   ["ἵνα" "jotta"]
+   ["εἰδῇς" "tietäisit"]
+   ["πῶς" "miten"]
+   ["δεῖ" "pitää"]
+   ["ἐν" "ssa"]
+   ["οἴκῳ" "talossa"]
+   ["θεοῦ" "Jumalan"]
+   ["ἀναστρέφεσθαι," "elää"]
+   ["ἥτις" "joka"]
+   ["ἐστὶν" "on"]
+   ["ἐκκλησία" "seurakunta"]
+   ["θεοῦ" "Jumalan"]
+   ["ζῶντος," "elävän"]
+   ["στῦλος" "pylväs"]
+   ["καὶ" "ja"]
+   ["ἑδραίωμα" "perusta"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "totuuden"]],
+  16
+  [["καὶ" "Ja"]
+   ["ὁμολογουμένως" "tunnustetusti"]
+   ["μέγα" "suuri"]
+   ["ἐστὶν" "on"]
+   ["τὸ" "[art.]"]
+   ["τῆς" "[art.]"]
+   ["εὐσεβείας" "jumalisuuden"]
+   ["μυστήριον·" "salaisuus"]
+   ["ὃς" "joka"]
+   ["ἐφανερώθη" "ilmestyi"]
+   ["ἐν" "ssa"]
+   ["σαρκί," "lihassa"]
+   ["ἐδικαιώθη" "vanhurskautettiin"]
+   ["ἐν" "ssa"]
+   ["πνεύματι," "hengessä"]
+   ["ὤφθη" "ilmestyi"]
+   ["ἀγγέλοις," "enkeleille"]
+   ["ἐκηρύχθη" "saarnattiin"]
+   ["ἐν" "ssa"]
+   ["ἔθνεσιν," "kansoille"]
+   ["ἐπιστεύθη" "uskottiin"]
+   ["ἐν" "ssa"]
+   ["κόσμῳ," "maailmassa"]
+   ["ἀνελήμφθη" "otettiin ylös"]
+   ["ἐν" "ssa"]
+   ["δόξῃ." "kirkkaudessa"]]}}

@@ -1,0 +1,396 @@
+{:lang :fi,
+ :book :2-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z",
+  17 "2026-10-12T17:53:41.232111117Z",
+  18 "2026-10-12T17:53:41.232111117Z",
+  19 "2026-10-12T17:53:41.232111117Z",
+  20 "2026-10-12T17:53:41.232111117Z",
+  21 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Οἴδαμεν" "tiedämme"]
+   ["γὰρ" "sillä"]
+   ["ὅτι" "että"]
+   ["ἐὰν" "jos"]
+   ["ἡ" "[art.]"]
+   ["ἐπίγειος" "maallinen"]
+   ["ἡμῶν" "meidän"]
+   ["οἰκία" "asumus"]
+   ["τοῦ" "[art.]"]
+   ["σκήνους" "majan"]
+   ["καταλυθῇ," "puretaan"]
+   ["οἰκοδομὴν" "rakennuksen"]
+   ["ἐκ" "estä"]
+   ["θεοῦ" "Jumalan"]
+   ["ἔχομεν" "meillä on"]
+   ["οἰκίαν" "asumuksen"]
+   ["ἀχειροποίητον" "käsin tekemättömän"]
+   ["αἰώνιον" "ianankaikkisen"]
+   ["ἐν" "ssa"]
+   ["τοῖς" "[art.]"]
+   ["οὐρανοῖς." "taivaissa"]],
+  2
+  [["καὶ" "ja"]
+   ["γὰρ" "sillä"]
+   ["ἐν" "ssä"]
+   ["τούτῳ" "tässä"]
+   ["στενάζομεν," "huokaamme"]
+   ["τὸ" "[art.]"]
+   ["οἰκητήριον" "asumuksemme"]
+   ["ἡμῶν" "meidän"]
+   ["τὸ" "[art.]"]
+   ["ἐξ" "stä"]
+   ["οὐρανοῦ" "taivaasta"]
+   ["ἐπενδύσασθαι" "pukea yllemme"]
+   ["ἐπιποθοῦντες," "intohimoisesti haluten"]],
+  3
+  [["εἴγε" "jos vain"]
+   ["καὶ" "ja"]
+   ["ἐνδυσάμενοι" "puettuina"]
+   ["οὐ" "ei"]
+   ["γυμνοὶ" "alastomina"]
+   ["εὑρεθησόμεθα." "löydetään meidät"]],
+  4
+  [["καὶ" "ja"]
+   ["γὰρ" "sillä"]
+   ["οἱ" "[art.]"]
+   ["ὄντες" "ollennut"]
+   ["ἐν" "ssä"]
+   ["τῷ" "[art.]"]
+   ["σκήνει" "majassa"]
+   ["στενάζομεν" "huokaamme"]
+   ["βαρούμενοι," "rasitettuina"]
+   ["ἐφ'" "llä"]
+   ["ᾧ" "jossa"]
+   ["οὐ" "ei"]
+   ["θέλομεν" "haluamme"]
+   ["ἐκδύσασθαι" "riisua itsestämme"]
+   ["ἀλλ'" "vaan"]
+   ["ἐπενδύσασθαι," "pukea yllemme"]
+   ["ἵνα" "jotta"]
+   ["καταποθῇ" "niellään"]
+   ["τὸ" "[art.]"]
+   ["θνητὸν" "kuolevainen"]
+   ["ὑπὸ" "alta"]
+   ["τῆς" "[art.]"]
+   ["ζωῆς." "elämän"]],
+  5
+  [["ὁ" "[art.]"]
+   ["δὲ" "mutta"]
+   ["κατεργασάμενος" "valmistanut"]
+   ["ἡμᾶς" "meidät"]
+   ["εἰς" "tao"]
+   ["αὐτὸ" "juuri"]
+   ["τοῦτο" "tätä"]
+   ["θεός," "Jumala"]
+   ["ὁ" "[art.]"]
+   ["δοὺς" "antanut"]
+   ["ἡμῖν" "meille"]
+   ["τὸν" "[art.]"]
+   ["ἀρραβῶνα" "käsirahan"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματος." "Hengen"]],
+  6
+  [["θαρροῦντες" "rohkeina"]
+   ["οὖν" "siis"]
+   ["πάντοτε" "aina"]
+   ["καὶ" "ja"]
+   ["εἰδότες" "tietäen"]
+   ["ὅτι" "että"]
+   ["ἐνδημοῦντες" "kodissa ollessamme"]
+   ["ἐν" "ssa"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "ruumiissa"]
+   ["ἐκδημοῦμεν" "olemme poissa"]
+   ["ἀπὸ" "stä"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου," "Herran"]],
+  7
+  [["διὰ" "lla"]
+   ["πίστεως" "uskon"]
+   ["γὰρ" "sillä"]
+   ["περιπατοῦμεν" "me vaellamme"]
+   ["οὐ" "ei"]
+   ["διὰ" "lla"]
+   ["εἴδους" "näön"]],
+  8
+  [["θαρροῦμεν" "rohkaisemme itseämme"]
+   ["δὲ" "mutta"]
+   ["καὶ" "ja"]
+   ["εὐδοκοῦμεν" "me mieluummin"]
+   ["μᾶλλον" "ennemmin"]
+   ["ἐκδημῆσαι" "poistua"]
+   ["ἐκ" "stä"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "ruumiista"]
+   ["καὶ" "ja"]
+   ["ἐνδημῆσαι" "kotiutua"]
+   ["πρὸς" "luo"]
+   ["τὸν" "[art.]"]
+   ["κύριον." "Herran"]],
+  9
+  [["διὸ" "siksi"]
+   ["καὶ" "myös"]
+   ["φιλοτιμούμεθα," "pyrimme"]
+   ["εἴτε" "joko"]
+   ["ἐνδημοῦντες" "kotona ollessamme"]
+   ["εἴτε" "tai"]
+   ["ἐκδημοῦντες," "poissa ollessamme"]
+   ["εὐάρεστοι" "kelvollisia"]
+   ["αὐτῷ" "hänelle"]
+   ["εἶναι." "olla"]],
+  10
+  [["τοὺς" "[art.]"]
+   ["γὰρ" "sillä"]
+   ["πάντας" "kaikki"]
+   ["ἡμᾶς" "meidät"]
+   ["φανερωθῆναι" "ilmestyä"]
+   ["δεῖ" "täytyy"]
+   ["ἔμπροσθεν" "edessä"]
+   ["τοῦ" "[art.]"]
+   ["βήματος" "tuomioistuimen"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ," "Kristuksen"]
+   ["ἵνα" "jotta"]
+   ["κομίσηται" "saada"]
+   ["ἕκαστος" "jokainen"]
+   ["τὰ" "[art.]"]
+   ["διὰ" "kautta"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "ruumiin"]
+   ["πρὸς" "mukaan"]
+   ["ἃ" "mitä"]
+   ["ἔπραξεν," "hän teki"]
+   ["εἴτε" "joko"]
+   ["ἀγαθὸν" "hyvää"]
+   ["εἴτε" "tai"]
+   ["φαῦλον." "huonoa"]],
+  11
+  [["εἰδότες" "tietäen"]
+   ["οὖν" "siis"]
+   ["τὸν" "[art.]"]
+   ["φόβον" "pelon"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Herran"]
+   ["ἀνθρώπους" "ihmisiä"]
+   ["πείθομεν," "taivutamme"]
+   ["θεῷ" "Jumalalle"]
+   ["δὲ" "mutta"]
+   ["πεφανερώμεθα·" "olemme ilmoitetut"]
+   ["ἐλπίζω" "toivon"]
+   ["δὲ" "mutta"]
+   ["καὶ" "ja"]
+   ["ἐν" "sisässä"]
+   ["ταῖς" "[art.]"]
+   ["συνειδήσεσιν" "omiatunnoissa"]
+   ["ὑμῶν" "teidän"]
+   ["πεφανερῶσθαι." "ilmoitetun olevan"]],
+  12
+  [["οὐ" "ei"]
+   ["γὰρ" "sillä"]
+   ["πάλιν" "taas"]
+   ["ἑαυτοὺς" "itseämme"]
+   ["συνιστάνομεν" "suosittelemme"]
+   ["ὑμῖν," "teille"]
+   ["ἀλλὰ" "vaan"]
+   ["ἀφορμὴν" "aiheen"]
+   ["διδόντες" "antaen"]
+   ["ὑμῖν" "teille"]
+   ["καυχήματος" "kerskauksen"]
+   ["ὑπὲρ" "puolesta"]
+   ["ἡμῶν," "meidän"]
+   ["ἵνα" "jotta"]
+   ["ἔχητε" "olisitte teillä"]
+   ["πρὸς" "kohti"]
+   ["τοὺς" "[art.]"]
+   ["ἐν" "kasvossa"]
+   ["προσώπῳ" "kasvoissa"]
+   ["καυχωμένους" "kerskaavien"]
+   ["καὶ" "ja"]
+   ["μὴ" "ei"]
+   ["ἐν" "sisässä"]
+   ["καρδίᾳ." "sydämessä"]],
+  13
+  [["εἴτε" "joko"]
+   ["γὰρ" "sillä"]
+   ["ἐξέστημεν," "olemme mielemme menettäneet"]
+   ["θεῷ·" "Jumalalle"]
+   ["εἴτε" "tai"]
+   ["σωφρονοῦμεν," "olemme järjissämme"]
+   ["ὑμῖν." "teille"]],
+  14
+  [["ἡ" "[art.]"]
+   ["γὰρ" "sillä"]
+   ["ἀγάπη" "rakkaus"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kristuksen"]
+   ["συνέχει" "pakottaa"]
+   ["ἡμᾶς," "meitä"]],
+  15
+  [["κρίναντας" "ratkeneet"]
+   ["τοῦτο," "tämä"]
+   ["ὅτι" "että"]
+   ["εἷς" "yksi"]
+   ["ὑπὲρ" "puolesta"]
+   ["πάντων" "kaikkien"]
+   ["ἀπέθανεν·" "kuoli"]
+   ["ἄρα" "siis"]
+   ["οἱ" "[art.]"]
+   ["πάντες" "kaikki"]
+   ["ἀπέθανον·" "kuolivat"]
+   ["καὶ" "ja"]
+   ["ὑπὲρ" "puolesta"]
+   ["πάντων" "kaikkien"]
+   ["ἀπέθανεν" "kuoli"]
+   ["ἵνα" "jotta"]
+   ["οἱ" "[art.]"]
+   ["ζῶντες" "elävät"]
+   ["μηκέτι" "ei enää"]
+   ["ἑαυτοῖς" "itselleen"]
+   ["ζῶσιν" "elävät"]
+   ["ἀλλὰ" "vaan"]
+   ["τῷ" "[art.]"]
+   ["ὑπὲρ" "puolesta"]
+   ["αὐτῶν" "heidän"]
+   ["ἀποθανόντι" "kuolleelle"]
+   ["καὶ" "ja"]
+   ["ἐγερθέντι." "herätykselle nousseelle"]],
+  16
+  [["ὥστε" "niin että"]
+   ["ἡμεῖς" "me"]
+   ["ἀπὸ" "estä"]
+   ["τοῦ" "[art.]"]
+   ["νῦν" "nyt"]
+   ["οὐδένα" "ketään"]
+   ["οἴδαμεν" "tiedämme"]
+   ["κατὰ" "lihan"]
+   ["σάρκα·" "lihaa"]
+   ["εἰ" "jos"]
+   ["καὶ" "käskin"]
+   ["ἐγνώκαμεν" "olemme tunteneet"]
+   ["κατὰ" "lihan"]
+   ["σάρκα" "lihaa"]
+   ["Χριστόν," "Kristuksen"]
+   ["ἀλλὰ" "vaan"]
+   ["νῦν" "nyt"]
+   ["οὐκέτι" "enää emme"]
+   ["γινώσκομεν." "tuntemme"]],
+  17
+  [["ὥστε" "niin että"]
+   ["εἴ" "jos"]
+   ["τις" "joku"]
+   ["ἐν" "Kristuksessa"]
+   ["Χριστῷ," "Kristuksessa"]
+   ["καινὴ" "uusi"]
+   ["κτίσις·" "luomakunta"]
+   ["τὰ" "[art.]"]
+   ["ἀρχαῖα" "vanhat"]
+   ["παρῆλθεν," "ovat menneet ohitse"]
+   ["ἰδοὺ" "katso"]
+   ["γέγονεν" "on tullut"]
+   ["καινά·" "uusiksi"]],
+  18
+  [["τὰ" "[art.]"]
+   ["δὲ" "mutta"]
+   ["πάντα" "kaikki"]
+   ["ἐκ" "lähtöisin"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Jumalasta"]
+   ["τοῦ" "[art.]"]
+   ["καταλλάξαντος" "joka sovitti"]
+   ["ἡμᾶς" "meidät"]
+   ["ἑαυτῷ" "itsensä"]
+   ["διὰ" "kautta"]
+   ["Χριστοῦ" "Kristuksen"]
+   ["καὶ" "ja"]
+   ["δόντος" "antoi"]
+   ["ἡμῖν" "meille"]
+   ["τὴν" "[art.]"]
+   ["διακονίαν" "palvelutyön"]
+   ["τῆς" "[art.]"]
+   ["καταλλαγῆς," "sovituksen"]],
+  19
+  [["ὡς" "näin"]
+   ["ὅτι" "että"]
+   ["θεὸς" "Jumala"]
+   ["ἦν" "oli"]
+   ["ἐν" "ssa"]
+   ["Χριστῷ" "Kristuksessa"]
+   ["κόσμον" "maailman"]
+   ["καταλλάσσων" "sovittaen"]
+   ["ἑαυτῷ," "itselleen"]
+   ["μὴ" "ei"]
+   ["λογιζόμενος" "laskien"]
+   ["αὐτοῖς" "heille"]
+   ["τὰ" "[art.]"]
+   ["παραπτώματα" "rikkomukset"]
+   ["αὐτῶν," "heidän"]
+   ["καὶ" "ja"]
+   ["θέμενος" "pannut"]
+   ["ἐν" "ssa"]
+   ["ἡμῖν" "meihin"]
+   ["τὸν" "[art.]"]
+   ["λόγον" "sanan"]
+   ["τῆς" "[art.]"]
+   ["καταλλαγῆς." "sovituksen"]],
+  20
+  [["ὑπὲρ" "puolesta"]
+   ["Χριστοῦ" "Kristuksen"]
+   ["οὖν" "siis"]
+   ["πρεσβεύομεν" "toimimme lähettiläinä"]
+   ["ὡς" "kuin"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Jumalan"]
+   ["παρακαλοῦντος" "kehottavan"]
+   ["δι'" "kautta"]
+   ["ἡμῶν·" "meidän"]
+   ["δεόμεθα" "rukoilemme"]
+   ["ὑπὲρ" "puolesta"]
+   ["Χριστοῦ," "Kristuksen"]
+   ["καταλλάγητε" "sovittukaa"]
+   ["τῷ" "[art.]"]
+   ["θεῷ." "Jumalan kanssa"]],
+  21
+  [["τὸν" "[art.]"]
+   ["μὴ" "ei"]
+   ["γνόντα" "tuntevan"]
+   ["ἁμαρτίαν" "syntiä"]
+   ["ὑπὲρ" "puolesta"]
+   ["ἡμῶν" "meidän"]
+   ["ἁμαρτίαν" "synniksi"]
+   ["ἐποίησεν," "teki"]
+   ["ἵνα" "jotta"]
+   ["ἡμεῖς" "me"]
+   ["γενώμεθα" "tulisimme"]
+   ["δικαιοσύνη" "vanhurskaudeksi"]
+   ["θεοῦ" "Jumalan"]
+   ["ἐν" "ssa"]
+   ["αὐτῷ." "hänessä"]]}}

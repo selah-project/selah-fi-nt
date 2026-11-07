@@ -1,0 +1,239 @@
+{:lang :fi,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "jos"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "kielillä"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "ihmisten"]
+   ["λαλῶ" "puhun"]
+   ["καὶ" "ja"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "enkelien"]
+   ["ἀγάπην" "rakkautta"]
+   ["δὲ" "mutta"]
+   ["μὴ" "en"]
+   ["ἔχω," "minulla ole"]
+   ["γέγονα" "olen tullut"]
+   ["χαλκὸς" "vaski"]
+   ["ἠχῶν" "kajahtava"]
+   ["ἢ" "tai"]
+   ["κύμβαλον" "kymbaali"]
+   ["ἀλαλάζον." "kilahtava"]],
+  2
+  [["καὶ" "ja"]
+   ["ἐὰν" "jos"]
+   ["ἔχω" "minulla on"]
+   ["προφητείαν" "profetian lahja"]
+   ["καὶ" "ja"]
+   ["εἰδῶ" "tiedän"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "salaisuudet"]
+   ["πάντα" "kaikki"]
+   ["καὶ" "ja"]
+   ["πᾶσαν" "kaiken"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "tiedon"]
+   ["καὶ" "ja"]
+   ["ἐὰν" "jos"]
+   ["ἔχω" "minulla on"]
+   ["πᾶσαν" "kaiken"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "uskon"]
+   ["ὥστε" "niin että"]
+   ["ὄρη" "vuoria"]
+   ["μεθιστάναι," "siirtämään"]
+   ["ἀγάπην" "rakkautta"]
+   ["δὲ" "mutta"]
+   ["μὴ" "en"]
+   ["ἔχω," "minulla ole"]
+   ["οὐθέν" "en mitään"]
+   ["εἰμι." "olen"]],
+  3
+  [["καὶ" "ja"]
+   ["ἐὰν" "jos"]
+   ["ψωμίσω" "annan ruokaa"]
+   ["πάντα" "kaikki"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "omaisuuteni"]
+   ["μου," "minun"]
+   ["καὶ" "ja"]
+   ["ἐὰν" "jos"]
+   ["παραδῶ" "annan"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "ruumiini"]
+   ["μου" "minun"]
+   ["ἵνα" "jotta"]
+   ["καυθήσομαι," "palaisin"]
+   ["ἀγάπην" "rakkautta"]
+   ["δὲ" "mutta"]
+   ["μὴ" "en"]
+   ["ἔχω," "minulla ole"]
+   ["οὐθὲν" "ei mitään"]
+   ["ὠφελοῦμαι." "hyödyn"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "rakkaus"]
+   ["μακροθυμεῖ," "kärsivällisesti kestää"]
+   ["χρηστεύεται" "on ystävällinen"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "rakkaus"]
+   ["οὐ" "ei"]
+   ["ζηλοῖ," "kadehdi"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "rakkaus"]
+   ["οὐ" "ei"]
+   ["περπερεύεται," "kerskaa"]
+   ["οὐ" "ei"]
+   ["φυσιοῦται," "pöyhkeile"]],
+  5
+  [["οὐκ" "ei"]
+   ["ἀσχημονεῖ," "käyttäydy sopimattomasti"]
+   ["οὐ" "ei"]
+   ["ζητεῖ" "etsi"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "omaa"]
+   ["οὐ" "ei"]
+   ["παροξύνεται," "katkeroitu"]
+   ["οὐ" "ei"]
+   ["λογίζεται" "pidä kirjaa"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "pahaa"]],
+  6
+  [["οὐ" "ei"]
+   ["χαίρει" "iloitse"]
+   ["ἐπὶ" "yli"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "vääryyden"]
+   ["συνχαίρει" "vaan iloitsee yhdessä"]
+   ["δὲ" "mutta"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "totuuden"]],
+  7
+  [["πάντα" "kaiken"]
+   ["στέγει," "kärsii"]
+   ["πάντα" "kaiken"]
+   ["πιστεύει," "uskee"]
+   ["πάντα" "kaiken"]
+   ["ἐλπίζει," "toivoo"]
+   ["πάντα" "kaiken"]
+   ["ὑπομένει." "kestää"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "rakkaus"]
+   ["οὐδέποτε" "ei koskaan"]
+   ["πίπτει·" "lankeaa pois"]
+   ["εἴτε" "joko"]
+   ["δὲ" "mutta"]
+   ["προφητεῖαι," "profetat"]
+   ["καταργηθήσονται·" "tehdään turhiksi"]
+   ["εἴτε" "joko"]
+   ["γλῶσσαι," "kielet"]
+   ["παύσονται·" "lakkaavat"]
+   ["εἴτε" "joko"]
+   ["γνῶσις," "tieto"]
+   ["καταργηθήσεται." "tehdään turhaksi"]],
+  9
+  [["ἐκ" "osittain"]
+   ["μέρους" "osasta"]
+   ["γὰρ" "sillä"]
+   ["γινώσκομεν" "ymmärdämme"]
+   ["καὶ" "ja"]
+   ["ἐκ" "osittain"]
+   ["μέρους" "osasta"]
+   ["προφητεύομεν·" "profetamme"]],
+  10
+  [["ὅταν" "kun"]
+   ["δὲ" "mutta"]
+   ["ἔλθῃ" "tulee"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "täydellinen"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "osittain"]
+   ["μέρους" "osasta"]
+   ["καταργηθήσεται." "tehdään turhaksi"]],
+  11
+  [["ὅτε" "kun"]
+   ["ἤμην" "olin"]
+   ["νήπιος," "lapsi"]
+   ["ἐλάλουν" "puhuin"]
+   ["ὡς" "niin kuin"]
+   ["νήπιος," "lapsi"]
+   ["ἐφρόνουν" "ajattelin"]
+   ["ὡς" "niin kuin"]
+   ["νήπιος," "lapsi"]
+   ["ἐλογιζόμην" "päätellen"]
+   ["ὡς" "niin kuin"]
+   ["νήπιος·" "lapsi"]
+   ["ὅτε" "kun"]
+   ["γέγονα" "olen tullut"]
+   ["ἀνήρ," "mies"]
+   ["κατήργηκα" "olen tehnyt tyhjiksi"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "lapsen"]],
+  12
+  [["βλέπομεν" "katsomme"]
+   ["γὰρ" "sillä"]
+   ["ἄρτι" "nyt"]
+   ["δι'" "peilin"]
+   ["ἐσόπτρου" "peilin"]
+   ["ἐν" "jäljennöksessä"]
+   ["αἰνίγματι," "arvoituksen"]
+   ["τότε" "silloin"]
+   ["δὲ" "mutta"]
+   ["πρόσωπον" "kasvot"]
+   ["πρὸς" "kasvoihin"]
+   ["πρόσωπον·" "kasvot"]
+   ["ἄρτι" "nyt"]
+   ["γινώσκω" "tunnen"]
+   ["ἐκ" "osittain"]
+   ["μέρους," "osasta"]
+   ["τότε" "silloin"]
+   ["δὲ" "mutta"]
+   ["ἐπιγνώσομαι" "tulen tuntemaan"]
+   ["καθὼς" "niin kuin"]
+   ["καὶ" "ja"]
+   ["ἐπεγνώσθην." "olen tullut tuntemaan"]],
+  13
+  [["νυνὶ" "nyt"]
+   ["δὲ" "siis"]
+   ["μένει" "pysyy"]
+   ["πίστις," "usko"]
+   ["ἐλπίς," "toivo"]
+   ["ἀγάπη," "rakkaus"]
+   ["τὰ" "[art.]"]
+   ["τρία" "kolme"]
+   ["ταῦτα·" "nämä"]
+   ["μείζων" "suurin"]
+   ["δὲ" "mutta"]
+   ["τούτων" "näistä"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "rakkaus"]]}}

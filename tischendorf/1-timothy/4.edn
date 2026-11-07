@@ -1,0 +1,269 @@
+{:lang :fi,
+ :book :1-timothy,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τὸ" "[art.]"]
+   ["δὲ" "mutta"]
+   ["πνεῦμα" "Henki"]
+   ["ῥητῶς" "selvästi"]
+   ["λέγει" "sanoo"]
+   ["ὅτι" "että"]
+   ["ἐν" "viimeisinä"]
+   ["ὑστέροις" "myöhäisinä"]
+   ["καιροῖς" "aikoina"]
+   ["ἀποστήσονταί" "luopuvat"]
+   ["τινες" "jotkut"]
+   ["τῆς" "[art.]"]
+   ["πίστεως," "uskosta"]
+   ["προσέχοντες" "kiinnittäen huomionsa"]
+   ["πνεύμασιν" "henkiin"]
+   ["πλάνοις" "petollisiin"]
+   ["καὶ" "ja"]
+   ["διδασκαλίαις" "oppeihin"]
+   ["δαιμονίων," "demonien"]],
+  2
+  [["ἐν" "ulkonaisuudessa"]
+   ["ὑποκρίσει" "teoissa"]
+   ["ψευδολόγων," "valheellisten"]
+   ["κεκαυστηριασμένων" "poltettu merkiksi"]
+   ["τὴν" "[art.]"]
+   ["ἰδίαν" "oman"]
+   ["συνείδησιν," "omatuntonsa"]],
+  3
+  [["κωλυόντων" "kieltäen"]
+   ["γαμεῖν," "naimasta"]
+   ["ἀπέχεσθαι" "pidättymään"]
+   ["βρωμάτων" "ruoista"]
+   ["ἃ" "jotka"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Jumala"]
+   ["ἔκτισεν" "loi"]
+   ["εἰς" "vastaanottamaan"]
+   ["μετάλημψιν" "osallisuutta"]
+   ["μετὰ" "kiitollisuudella"]
+   ["εὐχαριστίας" "kiitoksessa"]
+   ["τοῖς" "[art.]"]
+   ["πιστοῖς" "uskollisille"]
+   ["καὶ" "ja"]
+   ["ἐπεγνωκόσι" "täysin tunteville"]
+   ["τὴν" "[art.]"]
+   ["ἀλήθειαν." "totuuden"]],
+  4
+  [["ὅτι" "koska"]
+   ["πᾶν" "jokainen"]
+   ["κτίσμα" "luomakunnan osa"]
+   ["θεοῦ" "Jumalan"]
+   ["καλόν," "hyvä"]
+   ["καὶ" "ja"]
+   ["οὐδὲν" "ei mitään"]
+   ["ἀπόβλητον" "hylättävää"]
+   ["μετὰ" "kiitoksella"]
+   ["εὐχαριστίας" "otettavaksi"]
+   ["λαμβανόμενον," "vastaanotettuna"]],
+  5
+  [["ἁγιάζεται" "pyhitetään"]
+   ["γὰρ" "sillä"]
+   ["διὰ" "sanoman"]
+   ["λόγου" "Jumalan"]
+   ["θεοῦ" "kautta"]
+   ["καὶ" "ja"]
+   ["ἐντεύξεως." "rukouksen"]],
+  6
+  [["ταῦτα" "näitä"]
+   ["ὑποτιθέμενος" "esiin pannes"]
+   ["τοῖς" "[art.]"]
+   ["ἀδελφοῖς" "veljille"]
+   ["καλὸς" "hyvä"]
+   ["ἔσῃ" "tulet olemaan"]
+   ["διάκονος" "palvelija"]
+   ["Χριστοῦ" "Kristuksen"]
+   ["Ἰησοῦ," "Jeesuksen"]
+   ["ἐντρεφόμενος" "ravittuna"]
+   ["τοῖς" "[art.]"]
+   ["λόγοις" "sanoilla"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "uskon"]
+   ["καὶ" "ja"]
+   ["τῆς" "[art.]"]
+   ["καλῆς" "hyvän"]
+   ["διδασκαλίας" "opetuksen"]
+   ["ᾗ" "jota"]
+   ["παρηκολούθηκας·" "olet seurannut"]],
+  7
+  [["τοὺς" "[art.]"]
+   ["δὲ" "mutta"]
+   ["βεβήλους" "epäpyhät"]
+   ["καὶ" "ja"]
+   ["γραώδεις" "vanhanaikaiset"]
+   ["μύθους" "tarut"]
+   ["παραιτοῦ." "kartta"]
+   ["γύμναζε" "harjoita"]
+   ["δὲ" "mutta"]
+   ["σεαυτὸν" "itseäsi"]
+   ["πρὸς" "kohti"]
+   ["εὐσέβειαν·" "jumalisuutta"]],
+  8
+  [["ἡ" "[art.]"]
+   ["γὰρ" "sillä"]
+   ["σωματικὴ" "ruumiillinen"]
+   ["γυμνασία" "harjoitus"]
+   ["πρὸς" "(käytöksi) vähään"]
+   ["ὀλίγον" "vähän"]
+   ["ἐστὶν" "on"]
+   ["ὠφέλιμος," "hyödyllinen"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "mutta"]
+   ["εὐσέβεια" "jumalisuus"]
+   ["πρὸς" "kaikkeen"]
+   ["πάντα" "kaikkeen"]
+   ["ὠφέλιμός" "hyödyllinen"]
+   ["ἐστιν," "on"]
+   ["ἐπαγγελίαν" "lupauksen"]
+   ["ἔχουσα" "omistaen"]
+   ["ζωῆς" "elämän"]
+   ["τῆς" "[art.]"]
+   ["νῦν" "nyt"]
+   ["καὶ" "ja"]
+   ["τῆς" "[art.]"]
+   ["μελλούσης." "tulevasta"]],
+  9
+  [["πιστὸς" "Uskollinen"]
+   ["ὁ" "[art.]"]
+   ["λόγος" "sana"]
+   ["καὶ" "ja"]
+   ["πάσης" "kaiken"]
+   ["ἀποδοχῆς" "hyväksymisen"]
+   ["ἄξιος·" "arvoinen"]],
+  10
+  [["εἰς" "Tähän"]
+   ["τοῦτο" "tähän"]
+   ["γὰρ" "sillä"]
+   ["κοπιῶμεν" "näemme vaivaa"]
+   ["καὶ" "ja"]
+   ["ἀγωνιζόμεθα," "kilvoittelemme"]
+   ["ὅτι" "koska"]
+   ["ἠλπίκαμεν" "olemme panneet toivomme"]
+   ["ἐπὶ" "elävään"]
+   ["θεῷ" "Jumalaan"]
+   ["ζῶντι," "elävään"]
+   ["ὅς" "joka"]
+   ["ἐστιν" "on"]
+   ["σωτὴρ" "pelastaja"]
+   ["πάντων" "kaikkien"]
+   ["ἀνθρώπων," "ihmisten"]
+   ["μάλιστα" "etenkin"]
+   ["πιστῶν." "uskovaisten"]],
+  11
+  [["Παράγγελλε" "Käskin näitä"]
+   ["ταῦτα" "näitä"]
+   ["καὶ" "ja"]
+   ["δίδασκε." "opeta"]],
+  12
+  [["μηδείς" "kukaan älköön"]
+   ["σου" "sinun"]
+   ["τῆς" "[art.]"]
+   ["νεότητος" "nuoruutesi"]
+   ["καταφρονείτω," "väheksyköön"]
+   ["ἀλλὰ" "vaan"]
+   ["τύπος" "esikuva"]
+   ["γίνου" "ole"]
+   ["τῶν" "[art.]"]
+   ["πιστῶν" "uskovien"]
+   ["ἐν" "puhessasi"]
+   ["λόγῳ," "sanassa"]
+   ["ἐν" "elämäntavassasi"]
+   ["ἀναστροφῇ," "käytöksessä"]
+   ["ἐν" "rakkaudessa"]
+   ["ἀγάπῃ," "rakkaudessa"]
+   ["ἐν" "uskossasi"]
+   ["πίστει," "usossa"]
+   ["ἐν" "puhtaudessa"]
+   ["ἁγνείᾳ." "puhtaudessa"]],
+  13
+  [["ἕως" "kunnes"]
+   ["ἔρχομαι" "tulen"]
+   ["πρόσεχε" "panna się"]
+   ["τῇ" "[art.]"]
+   ["ἀναγνώσει," "lukemiseen"]
+   ["τῇ" "[art.]"]
+   ["παρακλήσει," "kehoitukseen"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ." "opetukseen"]],
+  14
+  [["μὴ" "älä"]
+   ["ἀμέλει" "unohda"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "sinussa"]
+   ["σοὶ" "sinulle"]
+   ["χαρίσματος," "armolahjaa"]
+   ["ὃ" "joka"]
+   ["ἐδόθη" "annettiin"]
+   ["σοι" "sinulle"]
+   ["διὰ" "profetian"]
+   ["προφητείας" "välityksellä"]
+   ["μετὰ" "käsiten"]
+   ["ἐπιθέσεως" "kättenpäällepanemisen"]
+   ["τῶν" "[art.]"]
+   ["χειρῶν" "käsien"]
+   ["τοῦ" "[art.]"]
+   ["πρεσβυτερίου." "vanhinten"]],
+  15
+  [["ταῦτα" "näihin"]
+   ["μελέτα," "mieti"]
+   ["ἐν" "näissä"]
+   ["τούτοις" "näissä"]
+   ["ἴσθι," "ole"]
+   ["ἵνα" "jotta"]
+   ["σου" "sinun"]
+   ["ἡ" "[art.]"]
+   ["προκοπὴ" "edistymisesi"]
+   ["φανερὰ" "näkyvä"]
+   ["ᾖ" "olisi"]
+   ["πᾶσιν." "kaikille"]],
+  16
+  [["ἔπεχε" "kiinnitä huomio"]
+   ["σεαυτῷ" "itseesi"]
+   ["καὶ" "ja"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ·" "opetukseen"]
+   ["ἐπίμενε" "pysy"]
+   ["αὐτοῖς·" "niissä"]
+   ["τοῦτο" "tässä"]
+   ["γὰρ" "sillä"]
+   ["ποιῶν" "näin tehden"]
+   ["καὶ" "ja"]
+   ["σεαυτὸν" "itsesi"]
+   ["σώσεις" "pelastat"]
+   ["καὶ" "ja"]
+   ["τοὺς" "[art.]"]
+   ["ἀκούοντάς" "kuulijat"]
+   ["σου." "sinut"]]}}
